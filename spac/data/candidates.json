@@ -8,7 +8,9 @@
    "https://economist.co.kr/article/view/ecn202610130049",
    "https://www.therich.io/ipo/81",
    "https://dealsite.co.kr/articles/153531",
-   "https://etfshopping.com/ipo/%EC%9A%B0%EB%A6%AC%ED%88%AC%EC%9E%90%EC%A0%9C1%ED%98%B8%EC%8A%A4%ED%8C%A9"
+   "https://etfshopping.com/ipo/%EC%9A%B0%EB%A6%AC%ED%88%AC%EC%9E%90%EC%A0%9C1%ED%98%B8%EC%8A%A4%ED%8C%A9",
+   "https://news.bizwatch.co.kr/article/market/2026/11/27/0018",
+   "https://www.etoday.co.kr/news/view/2654146"
   ],
   "subscription_start": "2026-12-02",
   "subscription_end": "2026-12-03",
@@ -31,7 +33,12 @@
    "https://news.bizwatch.co.kr/article/market/2026/11/13/0024",
    "https://news.bizwatch.co.kr/article/market/2026/11/20/0013",
    "https://www.lcnews.co.kr/news/articleView.html?idxno=211802",
-   "https://www.wikitree.co.kr/articles/1177207"
-  ]
+   "https://www.wikitree.co.kr/articles/1177207",
+   "https://www.etoday.co.kr/news/view/2654146",
+   "https://supple.kr/news/cmwznlmlz0oo0kwp8ljdg9ltd"
+  ],
+  "listing_date": "2026-12-03",
+  "demand_ratio": 1275.8,
+  "retail_shares": 1562500
  }
 ]
