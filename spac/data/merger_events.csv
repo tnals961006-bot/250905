@@ -4,3 +4,4 @@ spac,date,stage,target,price_before,price_after,note,source
 IBKS제25호스팩,2026-11-17,주총 가결,셀트릭스,,,"코드 0099X0. 주식매수청구 11/17~12/7, 합병기일 12/18, 신주 상장 2027-01-06 예정(스팩 소멸). 예심 청구 2026-07 → 승인 2026-09-29(MTN). listed.csv엔 상장일 미확인이라 미추가",https://news.mtn.co.kr/article/2026111714233077195 ; https://news.mtn.co.kr/news-detail/2026092908450536742
 IBKS제24호스팩,2026-11-20,주총 가결,,,,"코드 469480. 임시주총 합병승인 특별결의 가결(디지털투데이 단일 출처). 대상회사 미확인. listed.csv 미등재",https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=717151
 한화플러스제5호스팩,2026-11-26,주총 가결,,,,"임시주총 합병승인 특별결의 가결, 찬성률 96.1%(치킨스탁 공시 요약). 대상회사 미확인. listed.csv 미등재",https://www.chickstockfi.com/disclosures/20261126900326
+미래에셋비전스팩7호,2026-11-24,합병 일정 정정,오토핸즈,,,"주요사항보고서(회사합병결정) 2차 정정: 증권신고서 제출예정일·합병일정·주식매수청구권 요건 변경, 정정 후 합병기일 2027-04-08(치킨스탁 공시 요약, 단일 출처). listed.csv 미등재",https://www.chickstockfi.com/news/wire/filing-kr-20261124000455
