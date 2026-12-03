@@ -35,3 +35,8 @@ name,date,time,price,kind,source
 에스케이증권제14호스팩,2026-10-27,09:52,3475,보도가(시세 스냅샷),https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=0205H0
 한화플러스제6호스팩,2026-10-30,09:00,2810,시초가,https://etfshopping.com/ipo/%ED%95%9C%ED%99%94%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%9C6%ED%98%B8%EC%8A%A4%ED%8C%A9
 한화플러스제6호스팩,2026-10-30,15:30,1866,종가,https://etfshopping.com/ipo/%ED%95%9C%ED%99%94%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%9C6%ED%98%B8%EC%8A%A4%ED%8C%A9
+신영해피투모로우제12호스팩,2026-12-03,09:00,2400,시초가,https://www.businesspost.co.kr/BP?command=article_view&num=453588
+신영해피투모로우제12호스팩,2026-12-03,,2705,고가(장초반),https://www.businesspost.co.kr/BP?command=article_view&num=453588 ; http://www.newswell.co.kr/news/articleView.html?idxno=24238
+신영해피투모로우제12호스팩,2026-12-03,,1876,저가(10:47까지),https://www.businesspost.co.kr/BP?command=article_view&num=453588
+신영해피투모로우제12호스팩,2026-12-03,10:47,1880,보도가,https://www.businesspost.co.kr/BP?command=article_view&num=453588
+신영해피투모로우제12호스팩,2026-12-03,15:30,1872,종가(단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24238
