@@ -20,3 +20,4 @@ name,code,listing_date,trust_rate,price,price_date,status,status_date,note,sourc
 에스케이증권제14호스팩,0205H0,2026-10-27,,,,,,상장일은 위키트리 예정일+이투데이 10/27 신규상장 시세로 확인. 현재가 출처 시점 불명(stockhub 1866)→비움,https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=0205H0 ; https://stockhub.kr/stock/0205H0
 한화플러스제6호스팩,0127E0,2026-10-30,,1887,2026-11-16,,,2026-11-18 추가. 가격은 이투데이 시세 페이지 11-16 현재가(단일 출처). 상장일은 etfshopping(단일 출처)🟡,https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=0127E0
 신영해피투모로우제12호스팩,0231Y0,2026-12-03,,1872,2026-12-03,,,2026-12-04 추가. 코드 0231Y0(이투데이 시세 2026-12-08 확인). 가격은 상장일 종가(뉴스웰 단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24238 ; https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=0231Y0
+우리투자제1호스팩,0227D0,2026-12-14,,1851,2026-12-14,,,2026-12-15 추가. 코드 0227D0(검색 요약). 가격은 상장일 종가(뉴스웰 단일 출처)🟡,http://www.newswell.co.kr/news/articleView.html?idxno=24528 ; https://www.koreareport.co.kr/news/articleView.html?idxno=55794

@@ -40,3 +40,6 @@ name,date,time,price,kind,source
 신영해피투모로우제12호스팩,2026-12-03,,1876,저가(10:47까지),https://www.businesspost.co.kr/BP?command=article_view&num=453588
 신영해피투모로우제12호스팩,2026-12-03,10:47,1880,보도가,https://www.businesspost.co.kr/BP?command=article_view&num=453588
 신영해피투모로우제12호스팩,2026-12-03,15:30,1872,종가(단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24238
+우리투자제1호스팩,2026-12-14,09:00,2315,시초가,https://www.businesspost.co.kr/BP?command=article_view&num=454380
+우리투자제1호스팩,2026-12-14,,2400,고가(장초반),https://www.businesspost.co.kr/BP?command=article_view&num=454380 ; http://www.newswell.co.kr/news/articleView.html?idxno=24528
+우리투자제1호스팩,2026-12-14,15:30,1851,종가(단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24528
