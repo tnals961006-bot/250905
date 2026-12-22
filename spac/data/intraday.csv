@@ -26,7 +26,7 @@ name,date,time,price,kind,source
 한국제17호스팩,2026-09-22,10:08,4885,내 매도,사용자 실제 매도
 한국제17호스팩,2026-09-22,14:25,3665,보도가,https://www.job-post.co.kr/news/articleView.html?idxno=228818
 한국제17호스팩,2026-09-22,,5220,고가,https://www.hankyung.com/article/2026092217581
-한국제17호스팩,2026-09-22,15:30,2155,종가,https://www.ajunews.com/view/20260922091800089 ; https://www.hankyung.com/article/2026092217581
+한국제17호스팩,2026-09-22,15:30,,종가(출처 충돌: 한국경제·뉴스웨이 2155 vs 뉴스웰 2170),https://www.ajunews.com/view/20260922091800089 ; https://www.hankyung.com/article/2026092217581 ; http://www.newswell.co.kr/news/articleView.html?idxno=22177
 아이엠스팩1호,2026-11-04,10:13,2115,보도가,https://www.businesspost.co.kr/BP?command=article_view&num=451112
 아이엠스팩1호,2026-11-04,,3685,고가(장초반),http://www.newswell.co.kr/news/articleView.html?idxno=23373
 아이엠스팩1호,2026-11-04,14:21,1863,보도가,https://www.ajunews.com/view/20261104142149199
@@ -41,5 +41,6 @@ name,date,time,price,kind,source
 신영해피투모로우제12호스팩,2026-12-03,10:47,1880,보도가,https://www.businesspost.co.kr/BP?command=article_view&num=453588
 신영해피투모로우제12호스팩,2026-12-03,15:30,1872,종가(단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24238
 우리투자제1호스팩,2026-12-14,09:00,2315,시초가,https://www.businesspost.co.kr/BP?command=article_view&num=454380
+우리투자제1호스팩,2026-12-14,09:52,1870,보도가,https://www.businesspost.co.kr/BP?command=article_view&num=454380
 우리투자제1호스팩,2026-12-14,,2400,고가(장초반),https://www.businesspost.co.kr/BP?command=article_view&num=454380 ; http://www.newswell.co.kr/news/articleView.html?idxno=24528
 우리투자제1호스팩,2026-12-14,15:30,1851,종가(단일 출처),http://www.newswell.co.kr/news/articleView.html?idxno=24528
