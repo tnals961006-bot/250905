@@ -14,5 +14,16 @@
   "subscription_start": "2027-01-11",
   "subscription_end": "2027-01-12",
   "offer_size_eok": 150
+ },
+ {
+  "name": "키움히어로제3호스팩",
+  "brokers": [
+   "키움증권"
+  ],
+  "sources": [
+   "https://m.news.nate.com/view/20261221n29897",
+   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516492",
+   "https://www.newskorea.ne.kr/news/articleView.html?idxno=22432"
+  ]
  }
 ]
