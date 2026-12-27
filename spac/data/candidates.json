@@ -9,7 +9,9 @@
    "https://thevc.kr/bnk4specialpurposeaquisition",
    "https://todaystk.kr/ipo",
    "https://www.stock-tracker.co.kr/ipo",
-   "https://www.cbci.co.kr/news/articleView.html?idxno=638272"
+   "https://www.cbci.co.kr/news/articleView.html?idxno=638272",
+   "http://www.38.co.kr/html/fund/?o=r",
+   "https://www.newsway.co.kr/news/view?ud=2026122521331398067"
   ],
   "subscription_start": "2027-01-11",
   "subscription_end": "2027-01-12",
@@ -24,6 +26,18 @@
    "https://m.news.nate.com/view/20261221n29897",
    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516492",
    "https://www.newskorea.ne.kr/news/articleView.html?idxno=22432"
+  ]
+ },
+ {
+  "name": "카카오페이증권제1호스팩",
+  "brokers": [
+   "카카오페이증권"
+  ],
+  "offer_size_eok": 200,
+  "sources": [
+   "https://www.greened.kr/news/articleView.html?idxno=354285",
+   "http://www.newswell.co.kr/news/articleView.html?idxno=23468",
+   "https://dealsite.co.kr/articles/173721"
   ]
  }
 ]
